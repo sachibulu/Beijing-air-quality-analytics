@@ -1,0 +1,23 @@
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Generated model files
+outputs/models/*.rds
+
+# Sensitive credentials
+.env
+.Renviron
