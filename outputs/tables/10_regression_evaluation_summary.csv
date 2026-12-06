@@ -1,0 +1,4 @@
+"Model","RMSE","MAE","R_Squared","Source_File"
+"Multiple Linear Regression",18.2382993125673,9.81206453669114,0.951796939615238,"regression_model_comparison.csv"
+"Random Forest Regression",18.9314619552993,10.1300371505775,0.948063313244425,"regression_model_comparison.csv"
+"Persistence Baseline",19.3007928404636,10.0488985465759,0.946017097257278,"regression_model_comparison.csv"

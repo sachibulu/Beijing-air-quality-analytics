@@ -1,0 +1,134 @@
+Statistic,Var1,Var2,Freq
+1,,      no,Min.   :    1  
+2,,      no,1st Qu.: 8767  
+3,,      no,Median :17533  
+4,,      no,Mean   :17533  
+5,,      no,3rd Qu.:26298  
+6,,      no,Max.   :35064  
+7,,      no,NA
+8,,     year,Min.   :2013  
+9,,     year,1st Qu.:2014  
+10,,     year,Median :2015  
+11,,     year,Mean   :2015  
+12,,     year,3rd Qu.:2016  
+13,,     year,Max.   :2017  
+14,,     year,NA
+15,,    month,Min.   : 1.000  
+16,,    month,1st Qu.: 4.000  
+17,,    month,Median : 7.000  
+18,,    month,Mean   : 6.523  
+19,,    month,3rd Qu.:10.000  
+20,,    month,Max.   :12.000  
+21,,    month,NA
+22,,     day,Min.   : 1.00  
+23,,     day,1st Qu.: 8.00  
+24,,     day,Median :16.00  
+25,,     day,Mean   :15.73  
+26,,     day,3rd Qu.:23.00  
+27,,     day,Max.   :31.00  
+28,,     day,NA
+29,,     hour,Min.   : 0.00  
+30,,     hour,1st Qu.: 5.75  
+31,,     hour,Median :11.50  
+32,,     hour,Mean   :11.50  
+33,,     hour,3rd Qu.:17.25  
+34,,     hour,Max.   :23.00  
+35,,     hour,NA
+36,,    pm2_5,Min.   :  2.00  
+37,,    pm2_5,1st Qu.: 20.00  
+38,,    pm2_5,Median : 55.00  
+39,,    pm2_5,Mean   : 79.79  
+40,,    pm2_5,3rd Qu.:111.00  
+41,,    pm2_5,Max.   :999.00  
+42,,    pm2_5,NAs    :8739  
+43,,     pm10,Min.   :  2.0  
+44,,     pm10,1st Qu.: 36.0  
+45,,     pm10,Median : 82.0  
+46,,     pm10,Mean   :104.6  
+47,,     pm10,3rd Qu.:145.0  
+48,,     pm10,Max.   :999.0  
+49,,     pm10,NAs    :6449  
+50,,     so2,Min.   :  0.2856  
+51,,     so2,1st Qu.:  3.0000  
+52,,     so2,Median :  7.0000  
+53,,     so2,Mean   : 15.8308  
+54,,     so2,3rd Qu.: 20.0000  
+55,,     so2,Max.   :500.0000  
+56,,     so2,NAs    :9021  
+57,,     no2,Min.   :  1.026  
+58,,     no2,1st Qu.: 23.000  
+59,,     no2,Median : 43.000  
+60,,     no2,Mean   : 50.639  
+61,,     no2,3rd Qu.: 71.000  
+62,,     no2,Max.   :290.000  
+63,,     no2,NAs    :12116  
+64,,      co,Min.   :  100  
+65,,      co,1st Qu.:  500  
+66,,      co,Median :  900  
+67,,      co,Mean   : 1231  
+68,,      co,3rd Qu.: 1500  
+69,,      co,Max.   :10000  
+70,,      co,NAs    :20701  
+71,,      o3,Min.   :   0.2142  
+72,,      o3,1st Qu.:  11.0000  
+73,,      o3,Median :  45.0000  
+74,,      o3,Mean   :  57.3723  
+75,,      o3,3rd Qu.:  82.0000  
+76,,      o3,Max.   :1071.0000  
+77,,      o3,NAs    :13277  
+78,,     temp,Min.   :-19.90  
+79,,     temp,1st Qu.:  3.10  
+80,,     temp,Median : 14.50  
+81,,     temp,Mean   : 13.54  
+82,,     temp,3rd Qu.: 23.30  
+83,,     temp,Max.   : 41.60  
+84,,     temp,NAs    :398  
+85,,     pres,Min.   : 982.4  
+86,,     pres,1st Qu.:1002.3  
+87,,     pres,Median :1010.4  
+88,,     pres,Mean   :1010.7  
+89,,     pres,3rd Qu.:1019.0  
+90,,     pres,Max.   :1042.8  
+91,,     pres,NAs    :393  
+92,,     dewp,Min.   :-43.400  
+93,,     dewp,1st Qu.: -8.900  
+94,,     dewp,Median :  3.100  
+95,,     dewp,Mean   :  2.491  
+96,,     dewp,3rd Qu.: 15.100  
+97,,     dewp,Max.   : 29.100  
+98,,     dewp,NAs    :403  
+99,,     rain,Min.   : 0.00000  
+100,,     rain,1st Qu.: 0.00000  
+101,,     rain,Median : 0.00000  
+102,,     rain,Mean   : 0.06448  
+103,,     rain,3rd Qu.: 0.00000  
+104,,     rain,Max.   :72.50000  
+105,,     rain,NAs    :390  
+106,,        wd,Length   :420768  
+107,,        wd,N.unique :    16  
+108,,        wd,N.blank  :     0  
+109,,        wd,Min.nchar:     1  
+110,,        wd,Max.nchar:     3  
+111,,        wd,NAs      :  1822  
+112,,        wd,NA
+113,,     wspm,Min.   : 0.00  
+114,,     wspm,1st Qu.: 0.90  
+115,,     wspm,Median : 1.40  
+116,,     wspm,Mean   : 1.73  
+117,,     wspm,3rd Qu.: 2.20  
+118,,     wspm,Max.   :13.20  
+119,,     wspm,NAs    :318  
+120,,     station,Length   :420768  
+121,,     station,N.unique :    12  
+122,,     station,N.blank  :     0  
+123,,     station,Min.nchar:     6  
+124,,     station,Max.nchar:    13  
+125,,     station,NA
+126,,     station,NA
+127,,   datetime,Min.   :2013-03-01 00:00:00  
+128,,   datetime,1st Qu.:2014-03-01 05:45:00  
+129,,   datetime,Median :2015-03-01 11:30:00  
+130,,   datetime,Mean   :2015-03-01 11:30:00  
+131,,   datetime,3rd Qu.:2016-02-29 17:15:00  
+132,,   datetime,Max.   :2017-02-28 23:00:00  
+133,,   datetime,NA
